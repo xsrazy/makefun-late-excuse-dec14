@@ -16,3 +16,4 @@ python3 main.py
 
 Entry title: The Wrong Tote.
 Generator: deterministic Python 3.13, standard library only.
+Output: /output/entry.txt, one line, mode 0644.
